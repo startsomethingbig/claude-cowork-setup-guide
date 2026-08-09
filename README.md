@@ -6,7 +6,7 @@ Claude Cowork is the agentic mode of Claude, in the desktop app and, since July 
 
 > Maintained by [Automata AI](https://www.automataai.com.au/claude-cowork-setup?utm_source=github&utm_medium=readme&utm_campaign=cowork-guide), a Sydney-based Claude consultancy. We run our own business on Cowork — content pipeline, CRM, filing, reporting — and this guide is the setup we use ourselves.
 
-**Last updated: 3 August 2026 · Tested with Claude desktop app (Cowork GA release, April 2026 onward); web and mobile Cowork in beta from July 2026**
+**Last updated: 10 August 2026 · Tested with Claude desktop app (Cowork GA release, April 2026 onward); web and mobile Cowork in beta from July 2026**
 
 ---
 
@@ -64,7 +64,7 @@ cowork-workspace/
 └── 9-archive/        # completed work, read-mostly
 ```
 
-When you grant the folder, Cowork asks for permission. Cowork now has three approval modes: "Manually approve" (formerly "Ask before acting"), "Automatically approve" (an Auto mode that safety-checks each action before it runs, and uses more of your usage), and "Skip all approvals" (formerly "Act without asking"). Start with Manually approve; deletion always requires your approval in every mode ([Anthropic safety guidance](https://support.claude.com/en/articles/13364135-use-claude-cowork-safely)).
+When you grant the folder, Cowork asks for permission. Cowork now has three approval modes: "Manually approve" (formerly "Ask before acting"), "Automatically approve" (an Auto mode that safety-checks each action before it runs, and uses more of your usage), and "Skip all approvals" (formerly "Act without asking"). Start with Manually approve; deletion always requires your approval in every mode ([Anthropic safety guidance](https://support.claude.com/en/articles/13364135-use-claude-cowork-safely)). Note: "Automatically approve" is currently available on Pro and Max plans only — Team and Enterprise seats choose between Manually approve and Skip all approvals ([getting started guide](https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork)).
 
 ## Step 2 — Write your business context file
 
