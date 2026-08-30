@@ -6,7 +6,7 @@ Claude Cowork is the agentic mode of Claude, in the desktop app and, since July 
 
 > Maintained by [Automata AI](https://www.automataai.com.au/claude-cowork-setup?utm_source=github&utm_medium=readme&utm_campaign=cowork-guide), a Sydney-based Claude consultancy. We run our own business on Cowork — content pipeline, CRM, filing, reporting — and this guide is the setup we use ourselves.
 
-**Last updated: 24 August 2026 · Tested with Claude desktop app (Cowork GA release, April 2026 onward); web and mobile Cowork in beta from July 2026**
+**Last updated: 31 August 2026 · Tested with Claude desktop app (Cowork GA release, April 2026 onward); web and mobile Cowork in beta from July 2026**
 
 ---
 
@@ -70,7 +70,7 @@ When you grant the folder, Cowork asks for permission. Cowork now has three appr
 
 Without context, every session starts from scratch. A context file at the root of your workspace folder tells Claude who you are, what the business does, how you work, and what the rules are. Copy [templates/context-file-template.md](templates/context-file-template.md) and fill in the placeholders: business name and what you sell, your customers, tone of voice, tools you use, currency and date formats, and your standing rules (for example: "draft, never send" for anything customer-facing).
 
-Two levels work together: global instructions in the app's settings (short, stable facts) and the workspace context file (richer, edited as the business changes). Note that Cowork's memory currently persists within projects only — it does not carry across standalone sessions ([getting started guide](https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork)) — which makes the written context file the reliable backbone of your setup.
+Two levels work together: global instructions in the app's settings (short, stable facts) and the workspace context file (richer, edited as the business changes). Since 25 August 2026, Cowork's memory works across chat and Cowork sessions in the cloud — on by default for Free, Pro and Max plans, off by default for Team and Enterprise organisations until an admin turns it on ([release notes](https://support.claude.com/en/articles/12138966-release-notes); [getting started guide](https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork)). On a Team or Enterprise plan with memory off, the written context file remains the reliable backbone of your setup.
 
 ## Step 3 — Connect your tools
 
