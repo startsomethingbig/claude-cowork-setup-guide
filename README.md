@@ -6,7 +6,7 @@ Claude Cowork is the agentic mode of Claude, in the desktop app and, since July 
 
 > Maintained by [Automata AI](https://www.automataai.com.au/claude-cowork-setup?utm_source=github&utm_medium=readme&utm_campaign=cowork-guide), a Sydney-based Claude consultancy. We run our own business on Cowork — content pipeline, CRM, filing, reporting — and this guide is the setup we use ourselves.
 
-**Last updated: 14 December 2026 · Tested with Claude desktop app (Cowork GA release, April 2026 onward); web and mobile Cowork in beta from July 2026**
+**Last updated: 23 November 2026 · Tested with Claude desktop app (Cowork GA release, April 2026 onward); web and mobile Cowork in beta from July 2026**
 
 ---
 
@@ -35,8 +35,8 @@ Small business owners and operators (roughly 1 to 20 people) who want Claude Cow
 
 ## What you need before starting
 
-- **The Claude desktop app** on macOS, Windows, or Linux (beta), or Cowork on the web (claude.ai) and mobile. As of 7 July 2026 Cowork runs on web and mobile in addition to desktop — in beta, available on Pro, Max, Ultra and Team plans, and on Enterprise where an admin has enabled it ([get started guide](https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork)). Sessions run remotely on Anthropic's servers, so they keep going when your laptop is closed; you still need the desktop app open for a task to reach local files, your browser, or your computer directly.
-- **Any paid Claude plan.** Since 9 April 2026, Cowork is included on Pro, Max, Ultra, Team and Enterprise ([release notes](https://support.claude.com/en/articles/12138966-release-notes)). Pro is US$20/month (US$17/month billed annually); Team standard seats are US$25/month or US$20/month annually. In Australia expect roughly A$30–45 per user per month — confirm the exact figure in your billing screen, as Anthropic does not publish AUD pricing on a public page.
+- **The Claude desktop app** on macOS, Windows, or Linux (beta), or Cowork on the web (claude.ai) and mobile. As of 7 July 2026 Cowork runs on web and mobile in addition to desktop — in beta, available on Pro, Max and Team plans, and on Enterprise where an admin has enabled it ([get started guide](https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork)). Sessions run remotely on Anthropic's servers, so they keep going when your laptop is closed; you still need the desktop app open for a task to reach local files, your browser, or your computer directly.
+- **Any paid Claude plan.** Since 9 April 2026, Cowork is included on Pro, Max, Team and Enterprise ([release notes](https://support.claude.com/en/articles/12138966-release-notes)). Pro is US$20/month (US$17/month billed annually); Team standard seats are US$25/month or US$20/month annually. In Australia expect roughly A$30–45 per user per month — confirm the exact figure in your billing screen, as Anthropic does not publish AUD pricing on a public page.
 - **An internet connection throughout.** Cowork sessions run remotely, so they keep running when you close your laptop or the computer sleeps. The exception is work that touches local files, your browser, or your computer directly: that reaches your machine through the desktop app, so the app needs to be open for those steps ([getting started guide](https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork)).
 - **Access to the tools you want connected** — your email, calendar, accounting software, CRM.
 
@@ -163,11 +163,11 @@ Worth internalising: community reports of agentic-AI accidents (the widely share
 
 ### Is Claude Cowork available on Windows?
 
-Yes. Cowork reached general availability on both macOS and Windows on 9 April 2026, and the desktop app is also available for Linux (beta). Since 7 July 2026 it also runs on the web (claude.ai) and mobile — in beta, available on Pro, Max, Ultra and Team plans, and on Enterprise where an admin has enabled it. Sessions run remotely on Anthropic's servers and follow your account across devices; you still need the desktop app open for a task to reach local files, your browser, or your computer directly ([get started guide](https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork)).
+Yes. Cowork reached general availability on both macOS and Windows on 9 April 2026, and the desktop app is also available for Linux (beta). Since 7 July 2026 it also runs on the web (claude.ai) and mobile — in beta, available on Pro, Max and Team plans, and on Enterprise where an admin has enabled it. Sessions run remotely on Anthropic's servers and follow your account across devices; you still need the desktop app open for a task to reach local files, your browser, or your computer directly ([get started guide](https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork)).
 
 ### Which Claude plan do I need for Cowork?
 
-Any paid plan: Pro, Max, Ultra, Team or Enterprise. Pro is enough to start. Heavy daily automation pushes you toward Max for the heaviest user.
+Any paid plan: Pro, Max, Team or Enterprise. Pro is enough to start. Heavy daily automation pushes you toward Max for the heaviest user.
 
 ### How much does Claude Cowork cost for a small business?
 
